@@ -35,6 +35,8 @@ php -S localhost:8000 -t public
 
 Then open http://localhost:8000/register to create a patient account.
 
+Use synthetic patients and appointments only. Before any real deployment, independently check the Supabase schema, row-level access rules, cookie settings and backup arrangements; the presence of registration and booking pages is not evidence of clinical or production readiness. Report vulnerabilities privately through [SECURITY.md](SECURITY.md), without real patient data or service keys.
+
 ## License
 
 Licensed under the Apache License, Version 2.0. See `LICENSE` and `NOTICE`.
